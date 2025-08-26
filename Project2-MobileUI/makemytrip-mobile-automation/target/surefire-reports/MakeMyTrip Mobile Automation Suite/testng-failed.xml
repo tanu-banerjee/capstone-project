@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MakeMyTrip Mobile Automation Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.wipro.mobileui.util.ReportGenerator"/>
+  </listeners>
+  <test thread-count="5" name="Mobile Flight Search Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.wipro.mobileui.tests.MobileFlightSearchTest">
+        <methods>
+          <include name="testMobileFlightSearch"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testFlightSearchWithMultipleTravelers"/>
+        </methods>
+      </class> <!-- com.wipro.mobileui.tests.MobileFlightSearchTest -->
+    </classes>
+  </test> <!-- Mobile Flight Search Tests(failed) -->
+</suite> <!-- Failed suite [MakeMyTrip Mobile Automation Suite] -->

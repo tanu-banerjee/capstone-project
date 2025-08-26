@@ -1,0 +1,9 @@
+com\wipro\restapi\payload\User.class
+com\wipro\restapi\tests\DeleteUserTest.class
+com\wipro\restapi\tests\CreateUserWithGsonTest.class
+com\wipro\restapi\tests\CreateUserWithJacksonTest.class
+com\wipro\restapi\base\RestApiBaseTest.class
+com\wipro\restapi\util\ResponseValidator.class
+com\wipro\restapi\tests\CreateUserWithMapOrJsonObjectTest.class
+com\wipro\restapi\payload\PayloadUtil.class
+com\wipro\restapi\tests\UserApiTest.class

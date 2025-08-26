@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MakeMyTrip Automation Suite" parallel="methods" thread-count="2">
+    <listeners>
+        <listener class-name="com.wipro.automation.util.TestListener"/>
+    </listeners>
+    
+    <test name="Flight Search Tests">
+        <classes>
+            <class name="com.wipro.automation.tests.FlightBookingTest">
+                <methods>
+                    <include name="testFlightSearch"/>
+                    <include name="testFlightSearchWithMultipleCities"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <test name="Flight Filter Tests">
+        <classes>
+            <class name="com.wipro.automation.tests.FlightBookingTest">
+                <methods>
+                    <include name="testFlightSearchWithLowestPrice"/>
+                    <include name="testFlightSearchWithNonStop"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

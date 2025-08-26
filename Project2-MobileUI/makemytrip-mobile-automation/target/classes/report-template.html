@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MakeMyTrip Mobile UI Automation Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+        h1 {
+            color: #0066cc;
+            margin: 0;
+        }
+        .summary {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .summary-box {
+            padding: 15px;
+            border-radius: 5px;
+            width: 200px;
+        }
+        .total {
+            background-color: #e3f2fd;
+            border: 1px solid #bbdefb;
+        }
+        .passed {
+            background-color: #e8f5e9;
+            border: 1px solid #c8e6c9;
+        }
+        .failed {
+            background-color: #ffebee;
+            border: 1px solid #ffcdd2;
+        }
+        .skipped {
+            background-color: #fff8e1;
+            border: 1px solid #ffecb3;
+        }
+        .test-details {
+            margin-top: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        th, td {
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        th {
+            background-color: #f8f8f8;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .status-passed {
+            color: #4caf50;
+            font-weight: bold;
+        }
+        .status-failed {
+            color: #f44336;
+            font-weight: bold;
+        }
+        .status-skipped {
+            color: #ff9800;
+            font-weight: bold;
+        }
+        .timestamp {
+            color: #666;
+            font-size: 0.9em;
+            text-align: right;
+            margin-top: 20px;
+        }
+        .logo {
+            max-width: 200px;
+            margin-bottom: 10px;
+        }
+        .error-details {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-top: 10px;
+            border-radius: 4px;
+            font-family: monospace;
+            white-space: pre-wrap;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+        .test-method {
+            margin-bottom: 20px;
+        }
+        .test-method h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .duration {
+            font-style: italic;
+            color: #666;
+        }
+        .expand-btn {
+            background-color: #f0f0f0;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+            border-radius: 3px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://imgak.mmtcdn.com/pwa_v3/pwa_hotel_assets/header/mmtLogoWhite.png" alt="MakeMyTrip Logo" class="logo">
+            <h1>MakeMyTrip Mobile UI Automation Report</h1>
+            <p>Test execution report for mobile UI automation tests</p>
+        </header>
+
+        <div class="summary">
+            <div class="summary-box total">
+                <h2>Total Tests</h2>
+                <p id="total-tests">2</p>
+            </div>
+            <div class="summary-box passed">
+                <h2>Passed</h2>
+                <p id="passed-tests">2</p>
+            </div>
+            <div class="summary-box failed">
+                <h2>Failed</h2>
+                <p id="failed-tests">0</p>
+            </div>
+            <div class="summary-box skipped">
+                <h2>Skipped</h2>
+                <p id="skipped-tests">0</p>
+            </div>
+        </div>
+
+        <div class="test-details">
+            <h2>Test Execution Details</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Test Name</th>
+                        <th>Status</th>
+                        <th>Duration (ms)</th>
+                        <th>Start Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>testMobileFlightSearch</td>
+                        <td class="status-passed">PASSED</td>
+                        <td>15243</td>
+                        <td>2023-07-20 14:30:25</td>
+                    </tr>
+                    <tr>
+                        <td>testFlightSearchWithMultipleTravelers</td>
+                        <td class="status-passed">PASSED</td>
+                        <td>12876</td>
+                        <td>2023-07-20 14:30:41</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="test-method">
+            <h3>Test Method: testMobileFlightSearch</h3>
+            <p class="duration">Duration: 15.243 seconds</p>
+            <p>Description: Test flight search functionality on mobile browser</p>
+            <div>
+                <h4>Steps:</h4>
+                <ol>
+                    <li>Close initial popups</li>
+                    <li>Select round trip</li>
+                    <li>Select from city (Mumbai)</li>
+                    <li>Select to city (New Delhi)</li>
+                    <li>Select dates</li>
+                    <li>Select traveller and class</li>
+                    <li>Search flights</li>
+                    <li>Verify search results</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="test-method">
+            <h3>Test Method: testFlightSearchWithMultipleTravelers</h3>
+            <p class="duration">Duration: 12.876 seconds</p>
+            <p>Description: Test flight search with multiple travelers</p>
+            <div>
+                <h4>Steps:</h4>
+                <ol>
+                    <li>Close initial popups</li>
+                    <li>Select round trip</li>
+                    <li>Select from city (Bangalore)</li>
+                    <li>Select to city (Hyderabad)</li>
+                    <li>Select custom dates (10 days from now, return after 5 days)</li>
+                    <li>Select 2 travelers with Business class</li>
+                    <li>Search flights</li>
+                    <li>Verify search results</li>
+                </ol>
+            </div>
+        </div>
+
+        <p class="timestamp">Report generated on: <span id="generation-time">July 20, 2023 14:45:30</span></p>
+    </div>
+
+    <script>
+        // Update the timestamp with current date and time
+        document.getElementById('generation-time').textContent = new Date().toLocaleString();
+    </script>
+</body>
+</html>
