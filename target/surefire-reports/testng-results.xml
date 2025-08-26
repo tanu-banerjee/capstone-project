@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-22T00:23:37 IST" name="RestApiAutomationSuite" finished-at="2025-07-22T00:23:50 IST" duration-ms="12974">
+    <groups>
+    </groups>
+    <test started-at="2025-07-22T00:23:37 IST" name="CreateUserTests" finished-at="2025-07-22T00:23:47 IST" duration-ms="10068">
+      <class name="com.wipro.restapi.tests.CreateUserWithMapOrJsonObjectTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.wipro.restapi.tests.CreateUserWithMapOrJsonObjectTest@76508ed1]" started-at="2025-07-22T00:23:37 IST" name="setup" finished-at="2025-07-22T00:23:39 IST" duration-ms="1519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCreateUserWithEmptyPayload()[pri:0, instance:com.wipro.restapi.tests.CreateUserWithMapOrJsonObjectTest@76508ed1]" started-at="2025-07-22T00:23:39 IST" name="testCreateUserWithEmptyPayload" finished-at="2025-07-22T00:23:43 IST" duration-ms="4333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithEmptyPayload -->
+        <test-method signature="testCreateUserWithInvalidContentType()[pri:0, instance:com.wipro.restapi.tests.CreateUserWithMapOrJsonObjectTest@76508ed1]" started-at="2025-07-22T00:23:43 IST" name="testCreateUserWithInvalidContentType" finished-at="2025-07-22T00:23:44 IST" duration-ms="400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithInvalidContentType -->
+        <test-method signature="testCreateUserWithJSONObject()[pri:0, instance:com.wipro.restapi.tests.CreateUserWithMapOrJsonObjectTest@76508ed1]" started-at="2025-07-22T00:23:44 IST" name="testCreateUserWithJSONObject" finished-at="2025-07-22T00:23:46 IST" duration-ms="1997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithJSONObject -->
+        <test-method signature="testCreateUserWithMap()[pri:0, instance:com.wipro.restapi.tests.CreateUserWithMapOrJsonObjectTest@76508ed1]" started-at="2025-07-22T00:23:46 IST" name="testCreateUserWithMap" finished-at="2025-07-22T00:23:47 IST" duration-ms="1238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithMap -->
+        <test-method signature="testCreateUserWithMissingJob()[pri:0, instance:com.wipro.restapi.tests.CreateUserWithMapOrJsonObjectTest@76508ed1]" started-at="2025-07-22T00:23:47 IST" name="testCreateUserWithMissingJob" finished-at="2025-07-22T00:23:47 IST" duration-ms="485" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithMissingJob -->
+      </class> <!-- com.wipro.restapi.tests.CreateUserWithMapOrJsonObjectTest -->
+    </test> <!-- CreateUserTests -->
+    <test started-at="2025-07-22T00:23:48 IST" name="UserApiTests" finished-at="2025-07-22T00:23:50 IST" duration-ms="2757">
+      <class name="com.wipro.restapi.tests.UserApiTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.wipro.restapi.tests.UserApiTest@441772e]" started-at="2025-07-22T00:23:48 IST" name="setup" finished-at="2025-07-22T00:23:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCreateUser()[pri:0, instance:com.wipro.restapi.tests.UserApiTest@441772e]" started-at="2025-07-22T00:23:48 IST" name="testCreateUser" finished-at="2025-07-22T00:23:48 IST" duration-ms="535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUser -->
+        <test-method signature="testDeleteUser()[pri:0, instance:com.wipro.restapi.tests.UserApiTest@441772e]" started-at="2025-07-22T00:23:48 IST" name="testDeleteUser" finished-at="2025-07-22T00:23:49 IST" duration-ms="513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+        <test-method signature="testGetListUsers()[pri:0, instance:com.wipro.restapi.tests.UserApiTest@441772e]" started-at="2025-07-22T00:23:49 IST" name="testGetListUsers" finished-at="2025-07-22T00:23:49 IST" duration-ms="397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetListUsers -->
+        <test-method signature="testGetSingleUser()[pri:0, instance:com.wipro.restapi.tests.UserApiTest@441772e]" started-at="2025-07-22T00:23:49 IST" name="testGetSingleUser" finished-at="2025-07-22T00:23:49 IST" duration-ms="349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleUser -->
+        <test-method signature="testGetSingleUserNotFound()[pri:0, instance:com.wipro.restapi.tests.UserApiTest@441772e]" started-at="2025-07-22T00:23:49 IST" name="testGetSingleUserNotFound" finished-at="2025-07-22T00:23:49 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleUserNotFound -->
+        <test-method signature="testLoginSuccessful()[pri:0, instance:com.wipro.restapi.tests.UserApiTest@441772e]" started-at="2025-07-22T00:23:49 IST" name="testLoginSuccessful" finished-at="2025-07-22T00:23:50 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginSuccessful -->
+        <test-method signature="testRegisterSuccessful()[pri:0, instance:com.wipro.restapi.tests.UserApiTest@441772e]" started-at="2025-07-22T00:23:50 IST" name="testRegisterSuccessful" finished-at="2025-07-22T00:23:50 IST" duration-ms="444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterSuccessful -->
+      </class> <!-- com.wipro.restapi.tests.UserApiTest -->
+    </test> <!-- UserApiTests -->
+  </suite> <!-- RestApiAutomationSuite -->
+</testng-results>
