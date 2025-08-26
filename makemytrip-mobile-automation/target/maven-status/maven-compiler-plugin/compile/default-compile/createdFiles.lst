@@ -1,0 +1,4 @@
+com\wipro\mobileui\util\ReportGenerator.class
+com\wipro\mobileui\base\MobileTestBase.class
+com\wipro\mobileui\pages\MobileHomePage.class
+com\wipro\mobileui\util\ReportGenerator$TestResult.class
